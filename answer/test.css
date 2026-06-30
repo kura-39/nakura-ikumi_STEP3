@@ -1,0 +1,165 @@
+/* 全体のベース設定 */
+body {
+    font-family: "Yu Gothic", "Yu Gothic", sans-serif;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+  }
+
+  h2{
+    color: #255c27;
+
+  }
+  
+  /* 全体の余白 */
+  main, section, header, footer, aside, nav {
+    padding: 20px;
+  }
+  main{
+    /*中央寄せ  */
+    text-align:center;
+    background-color: #faf8f5;
+  }
+  /* ヘッダーのデザイン */
+  header {
+    background-color: #255c27;
+    color: white;
+    text-align: center;
+  }
+  
+  /* ナビゲーションのデザイン */
+  nav {
+    padding: 10px 20px;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+  }
+  
+  nav li {
+    margin-right: 15px;
+    color: white;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #ffd700;
+    font-weight: bold;
+  }
+  
+  /* 各セクションの見出し */
+  section h2 {
+    border-bottom: 2px solid #255c27;
+    padding-bottom: 5px;
+    margin-top: 30px;
+  }
+  
+  /* 画像の調整 */
+  img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 10px 0;
+  }
+  
+  /* 表（テーブル）のデザイン */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #f8f4f4;
+  }
+  
+  /* フォームのスタイル */
+  form {
+    margin-top: 20px;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  textarea,
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  button {
+    background-color: #255c27;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #255c27;
+  }
+  
+  /* aside（補足情報） */
+  aside {
+    background-color: #f8f4f4;
+    border-left: 5px solid #255c27;
+    margin: 30px 20px;
+    padding: 15px;
+  }
+  
+  /* フッターのスタイル */
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+  }
+
+  .menu-list{
+    /* 横並びにする */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .menu-item{
+    /* 余白 */
+    margin: 40px;
+    background-color: white;
+    list-style: none;
+  }
+
+  .contact-form{
+    width: 50%;
+    margin: 0 auto;
+  }
+
+  button{
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .contact-form-item{
+    width: 94%;
+  }

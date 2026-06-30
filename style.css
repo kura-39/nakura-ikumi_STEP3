@@ -1,0 +1,113 @@
+body{
+    font-family:YuGothic, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color:#333;
+    background-color:#fff;
+    margin: 0;
+    padding: 0;
+
+}
+
+header{
+    background-color: #21a902;
+    color:#fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav .nav-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+.nav .nav-item a {
+    text-decoration: none;
+    color: #fff;
+    transition: color 0.2s ease;
+}
+
+    .nav .nav-item a:hover{
+      color: #ffe066;
+}
+  
+  /* TODO: 行の高さを設定しよう */
+  
+  /* TODO: 外側余白をリセットしよう */
+  
+  /* TODO: 内側余白もリセットしよう */
+section{
+    text-align: center;
+}
+
+.section-title {
+    text-decoration: underline;
+    color: #21a902;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+.menu-item {
+    width: 300px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.contact-form-item {
+    display: flex;
+}
+}
+
+/* ヘッダー */
+header {
+  /* TODO: 背景色を設定しよう */
+  
+  /* TODO: 文字色を設定しよう */
+  
+  /* TODO: テキストを中央揃えにしよう */
+  
+  /* TODO: 上下の余白を設定 */
+  
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #21a902;
+    color: #fff;
+}
+
+
+.about-image{
+    width: 40%;
+}
+
+.menu-image{
+    width: 100%;
+}
