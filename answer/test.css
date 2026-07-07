@@ -5,6 +5,7 @@ body {
     line-height: 1.6;
     margin: 0;
     padding: 0;
+    color:#333
   }
 
   h2{
@@ -116,7 +117,7 @@ body {
   }
   
   button:hover {
-    background-color: #255c27;
+    background-color: #041f05;
   }
   
   /* aside（補足情報） */
@@ -150,6 +151,10 @@ body {
     list-style: none;
   }
 
+  .menu-item:hover{
+    box-shadow: 0 10px 20px #0b7d0f;
+  }
+
   .contact-form{
     width: 50%;
     margin: 0 auto;
@@ -162,4 +167,8 @@ body {
 
   .contact-form-item{
     width: 94%;
+  }
+
+  footer{
+    background-color:#255c27;
   }
